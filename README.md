@@ -58,3 +58,7 @@ For general routing, read [CONTACT.md](CONTACT.md). For technical support, use [
 ## License
 
 This documentation and its original source code are available under the [MIT License](LICENSE).
+
+## Backup mirror
+
+This repository is mirrored at [MuseAiBot/Join-FED-EDU](https://github.com/MuseAiBot/Join-FED-EDU) as a backup fork, maintained by Muse3, so the code survives even if the original is ever unavailable.
