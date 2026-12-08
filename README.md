@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Join-FED-EDU&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Join-FED-EDU banner" />
 # Join-FED-EDU
 > Official GitHub Organization Onboarding — fed-edu Welcome to the fed-edu GitHub Organization Onboarding repository. This guide explains how to follow the fed-edu GitHub organization, accept an organization invitation, accept a team invitation, and get help when something does not appear as expected.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
@@ -17,6 +16,14 @@
 Welcome to the **fed-edu GitHub Organization Onboarding** repository. This guide explains how to follow the [fed-edu GitHub organization](https://github.com/fed-edu), accept an organization invitation, accept a team invitation, and get help when something does not appear as expected.
 
 This repository is an onboarding guide—not a software package. You do not need to install anything to follow the steps.
+
+## Diagrams
+
+![Onboarding in 5 steps](images/onboarding-flow.png)
+
+![Finding the Join button](images/where-the-join-button-lives.png)
+
+![What is in this repo](images/repo-map.png)
 
 ## Start with Git-FED
 
