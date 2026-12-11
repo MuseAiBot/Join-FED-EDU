@@ -1,5 +1,7 @@
 <div align="center">
 # Join-FED-EDU
+
+![Join Fed Edu](assets/hero.svg)
 > Official GitHub Organization Onboarding — fed-edu Welcome to the fed-edu GitHub Organization Onboarding repository. This guide explains how to follow the fed-edu GitHub organization, accept an organization invitation, accept a team invitation, and get help when something does not appear as expected.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
